@@ -21,10 +21,10 @@
 
 Name:		trinity-tqt3
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	TQt GUI Library, Version 3
 Group:		System/GUI/Other
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
